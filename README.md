@@ -26,4 +26,6 @@ This project is a recreation of Piet Mondrian's abstract art using CSS Grid Layo
 
 Open `index.html` in any modern web browser to see the Mondrian-inspired grid layout.
 
+Or view the live demo at: https://fizakhan0427.github.io/Mondrian-Project/
+
 💻 Made by FIZA
